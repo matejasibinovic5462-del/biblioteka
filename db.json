@@ -1,0 +1,79 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "5302",
+      "username": "ljuba",
+      "password": "ljubicc",
+      "role": "user"
+    },
+    {
+      "id": "55f7",
+      "username": "vladimir",
+      "password": "vladica",
+      "role": "admin"
+    },
+    {
+      "id": "714a",
+      "username": "zibe",
+      "password": "zibepijesok",
+      "role": "user"
+    }
+  ],
+  "books": [
+    {
+      "title": "Mucnina",
+      "author": "Zan-Pol Sartre",
+      "year": 1938,
+      "description": "Glavni motiv romana je osećaj mučnine – egzistencijalna teskoba i nelagodnost koju Rokanten doživljava kada shvata da stvari, ljudi i njegova sopstvena egzistencija nemaju unapred zadat smisao. Kroz introspektivne zapise, Sartre prikazuje čovekovu slobodu, ali i teret te slobode: svet nema značenje osim onog koje mu sami damo.",
+      "cover": "blob:http://localhost:5173/f27b667d-0578-4d85-ae21-d75db01d1514",
+      "id": "d3bf"
+    },
+    {
+      "title": "Vladar",
+      "author": "Nikolo Makijaveli",
+      "year": 1532,
+      "description": "\"The Prince\" (Vladalac) je politički traktat koji je napisao Nikolo Makijaveli 1513. godine, a objavljen je posthumno 1532. Knjiga se smatra jednim od najuticajnijih dela političke filozofije.\n\nU njoj Makijaveli daje savete vladarima kako da osvoje, učvrste i zadrže vlast. Ističe važnost realne politike (politike zasnovane na činjenicama, a ne na moralnim idealima), naglašavajući da cilj opravdava sredstva. Preporučuje da vladar bude mudar, odlučan, ali i spreman na upotrebu prevare i sile ako je to potrebno za očuvanje države.",
+      "cover": "blob:http://localhost:5173/f1732bce-2231-4b1f-9653-6419bac6bece",
+      "id": "5dd8"
+    },
+    {
+      "title": "Metamorfoza",
+      "author": "Franz Kafka",
+      "year": 1915,
+      "description": "\"The Metamorphosis\" (Preobražaj) je novela Franca Kafke, prvi put objavljena 1915. godine. Delo započinje naglo – glavni junak, trgovački putnik Gregor Samsa, jednog jutra se budi i otkriva da se pretvorio u ogromnog insekta.\n\nKroz Gregorovu transformaciju Kafka istražuje teme otuđenja, porodičnih odnosa, odgovornosti i apsurda ljudskog postojanja. Njegova porodica u početku reaguje sa šokom, a zatim ga postepeno odbacuje, što simbolizuje usamljenost i izolaciju pojedinca u modernom društvu.",
+      "cover": "blob:http://localhost:5173/d8fd5621-c0ba-4b7f-9897-6bdb7cc19824",
+      "id": "6d48"
+    },
+    {
+      "title": "Meditacije",
+      "author": "Marko Aurelije",
+      "year": 161,
+      "description": "\"Meditations\" (Meditacije) je zbirka ličnih zapisa rimskog cara Marka Aurelija, nastala u 2. veku. Knjiga nije bila namenjena objavljivanju, već ličnom vođenju kroz svakodnevne borbe i moralna pitanja.\n\nU njoj Marko Aurelije razmišlja o stoicizmu, prolaznosti života, dužnosti, samodisciplini i unutrašnjem miru. Naglašava važnost vrline, razuma i prihvatanja onoga što je van naše kontrole.",
+      "cover": "blob:http://localhost:5173/929d0fa7-b2c6-4cb0-897b-fb197ffa084b",
+      "id": "719b"
+    },
+    {
+      "id": "4b69",
+      "title": "Tako je govorio Zaratustra",
+      "author": "Fridrih Nice",
+      "year": 1883,
+      "description": "\"Tako je govorio Zaratustra\" je filozofski roman Fridriha Ničea, objavljen u četiri dela između 1883. i 1885. godine. Delo je napisano u obliku pesničko-filozofskih beseda koje drži prorok Zaratustra, kroz koje Nietzsche iznosi svoje ideje.\n\nGlavne teme su nadčovek (Übermensch) kao ideal čoveka koji prevazilazi postojeće moralne i društvene norme, volja za moć kao pokretačka sila života, i učenje o večnom vraćanju. Knjiga kritikuje tradicionalne vrednosti, religiju i moral, nudeći viziju čoveka koji sam stvara smisao svog postojanja.",
+      "cover": "blob:http://localhost:5173/9a7d734d-955b-4d97-b639-3d129e39a8c9"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "0f79",
+      "userId": "5302",
+      "bookId": "6d48",
+      "from": "2025-09-19",
+      "to": "2025-10-01"
+    }
+  ]
+}
